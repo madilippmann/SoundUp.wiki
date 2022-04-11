@@ -17,17 +17,18 @@ HOLOGRAM is a clone of Instagram.
 * Users can update comments on posts
 * Users can delete comments
 
-## 4. Favorites 
-* Users can follow other users
-* Users can view other users' followers/following lists
-
-## 5. Search (Bonus)
+## 4. Search (Bonus)
 * Users can search artists by name
 
-## 6. Artist Pages (Bonus)
+## 5. Artist Pages (Bonus)
 * Users can signup as artists and create an artist profile
 * Artists can edit their profile
 * Artists confirm or reject booking requests
+* Artists can upload audio files to display on profile page
+
+## 6. Favorites (Bonus)
+* Users can follow other users
+* Users can view other users' followers/following lists
 
 ## 7. Direct Messaging (Bonus)
 * Users and artists can communicate via direct messaging
