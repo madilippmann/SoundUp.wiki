@@ -1,6 +1,6 @@
-HOLOGRAM is a clone of Instagram.
+SoundOut is a clone of OpenTable.
 
-## 1. Booking
+## 1. Bookings
 * Users can create a new booking booking
 * Users can edit and view existing artist bookings
 * Users can delete existing artist bookings
@@ -20,8 +20,7 @@ HOLOGRAM is a clone of Instagram.
 * Artists can upload audio files to display on profile page
 
 ## 5. Favorites (Bonus)
-* Users can follow other users
-* Users can view other users' followers/following lists
+* Users can favorite and un-favorite other users
 
 ## 6. Direct Messaging (Bonus)
 * Users and artists can communicate via direct messaging
