@@ -10,8 +10,8 @@ _Discover artists by category_
 ### `/artists/:artistId`
 _Any artist's profile page_
 
-### `/bookings`
-_Page for managing bookings_
+### `/dashboard`
+_Page for managing bookings and favorites_
 
 ### `/messages` (Bonus)
 _Page for direct messages_
