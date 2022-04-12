@@ -1,4 +1,5 @@
-## Sign Up
+# Users / Auth
+### Sign Up
 
 _**As an unregistered user, I want to be able to sign up for the website.**_
 
@@ -9,7 +10,7 @@ _**As an unregistered user, I want to be able to sign up for the website.**_
 * When I enter invalid data on the signup form:
      * I would like the website to inform me of the validations I failed to pass.
 
-## Log in
+### Log in
 
 _**As a registered and unauthorized user, I want to be able to log into my account.**_
 
@@ -20,27 +21,29 @@ _**As a registered and unauthorized user, I want to be able to log into my accou
 * When I enter invalid data on the login form:
     * I would like the website to inform me of the validations I failed to pass.
 
-## Demo User / Public
+### Demo User / Public
 
 _**As a logged out user, I would like an easy-to-find demo user button on splash page header that allows me to visit the use of the site's features as a guest.**_
 
 * When I'm on the splash page:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
 
-## Log Out
+### Log Out
 
 _**As a logged in user, I want to log out via a log out button on the navbar.**_
 
 * While on any page of the site:
     * I can log out of my account and be redirected to the login splash page.
 
-## Creating Bookings
+# Bookings Feature
+
+### Creating Bookings
 _**As a logged in user, I want to be able to book artists.**_
 
 * When I'm on the the /artists/:artistId page:
     * I can fill out a form to book that artist.
 
-## Viewing Bookings
+### Viewing Bookings
 _**As a logged in user, I want to be able to view all my upcoming and previous bookings**_
 
 * When I'm on the /dashboard page:
@@ -48,28 +51,29 @@ _**As a logged in user, I want to be able to view all my upcoming and previous b
     * I can view my previous bookings previews under the previous bookings tab.
     * I can view all of a booking's information (both upcoming and previous) in a modal upon selecting that booking preview.
 
-## Editing Bookings
+### Editing Bookings
 
 _**As a logged in user, I want to be able to change existing bookings**_
 
 * When I'm on the /dashboard page and open an individual booking's modal:
     * I can select an edit button that will render a prefilled form for me to edit and resubmit my booking details.
 
-## Deleting Bookings:
+### Deleting Bookings:
 
 _**As a logged in user, I want to be able to cancel bookings.**_
 
 * When I'm on the /dashboard page and open an individual booking's modal:
     * I can select a delete button that will cancel my booking and remove it from my bookings page.
  
-## Creating Reviews
+# Reviews Feature
+### Creating Reviews
 
 _**As a logged in user, I want to be able to review artists.**_
 
 * When I'm on the artist/:artistId page:
     * I add a written review and rating for the artist.
 
-## Viewing Reviews
+### Viewing Reviews
 
 _**As a logged in user, I want to be review an artist.**_
 
@@ -79,7 +83,7 @@ _**As a logged in user, I want to be review an artist.**_
 * When I'm on the /dashboard page under the reviews tab:
     * I can view the artist card for each artist I have reviewed. Upon clicking that card, I will be redirected to the section of the artist's page where my comment exists.
 
-## Editing Reviews
+### Editing Reviews
 
 _**As a logged in user, I want to be able to edit my reviews.**_
 
@@ -87,14 +91,14 @@ _**As a logged in user, I want to be able to edit my reviews.**_
     * I can click an edit button that will render a prefilled form with my review.
     * I can edit that form to change my rating and/or my comment.
 
-## Deleting Reviews
+### Deleting Reviews
 
 _**As a logged in user, I want to be able to delete a review.**_
 
 * When I'm on the /artist/:artistId page:
        * I can select a delete button that will delete my review and remove it from the comment section of that artist's page.
 
-## Search (Bonus)
+# Search Feature (Bonus)
 
 _**As a logged in user, I want to be able to search artists by name and genre.**_
 
@@ -102,6 +106,37 @@ _**As a logged in user, I want to be able to search artists by name and genre.**
     * I will be shown a list of results that match or are related to my query.
     * I can click on one of the listed results and be redirected to that artist's page.
 
-## Artist Pages (Bonus)
-__**As a logged out user I want to be able to signup for an artist account or login to my artist account**__
+# Artist Account Feature (Bonus)
+### Creating Artists 
+
+_**As a logged out user I want to be able to signup for a regular account with added artist permissions.**_
+
+* When I'm on the /signup page:
+    * I can select a 'signup as artist' checkbox to add artist feature and permissions to my account
+    * Upon selecting the 'signup as artist' checkbox, an additional form will appear in which I can add my relevant artist information before submitting my full signup form.
+
+_**As a logged in normal user I want to be able to change my account settings so that I can be listed as an artist.**_
+
+* From anywhere on the site, when I select the 'upgrade to artist' option from the user dropdown in the nav bar:
+    * A modal will pop up with a form for me to submit the addition information needed to create my artist page.
+
+### Viewing Artists 
+
+_**As a logged in user with an artist account, I want to be able to view my artist profile and other artist profiles.**_
+
+* When I'm on the /artists/:artistId page:
+    * I can see my full artist page.
+
+
+### Editing Artists
+
+_**As a logged in user with an artist account, I want to be able to up my artist profile.**_
+
+* When I'm on the /artists/:artistId page:
+    * I can select an edit button, after which a modal with an editable prefilled form will appear.
+    * Upon submitting that form with my adjusted information, my artist profile page will be updated.
+
+
+
+
 
