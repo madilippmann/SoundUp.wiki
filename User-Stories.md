@@ -154,6 +154,23 @@ _**As a logged in user with an artist account, I want to be able to up my artist
     * Upon submitting that form with my adjusted information, my artist profile page will be updated.
 
 
+# Direct Messaging (Bonus)
 
+### Creating Message Threads
+* When I'm on the /messages page:
+    * I can search for and select an artist to start a new message thread with.
+
+### Viewing Message Threads:
+* When I'm on the /messages page:
+    * I can see all the message threads between myself and other artists listed out in the sidebar.
+
+
+### Creating Messages
+* When I'm on the /messages page and have selected a specific message thread:
+    * I can send a message to that artist.
+
+### Viewing Messages
+* When I'm on the /messages page and have selected a specific message thread:
+    * I can view all messages between myself and the selected artist.
 
 
