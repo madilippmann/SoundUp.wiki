@@ -106,6 +106,23 @@ _**As a logged in user, I want to be able to search artists by name and genre.**
     * I will be shown a list of results that match or are related to my query.
     * I can click on one of the listed results and be redirected to that artist's page.
 
+
+# Favorites Feature (Bonus)
+
+### Creating / Deleting Favorites
+_**As a logged in user, I want to be favorite or un-favorite favorite any artist.**_
+
+* When I'm on the /artists/:artistId page:
+    * I can click a button to add that artist to my list of favorite artists.
+    * I can click that favorite button again to remove that artist from my list of favorite artists.
+
+### Viewing Favorites
+_**As a logged in user, I want to be view my favorite artists.**_
+
+* When I'm on the /dashboard page:
+    * I can selected a tab that will display preview cards for all my favorited artists.
+    * Upon selecting one of those artist preview cards, I will be redirected that that artist's page.
+
 # Artist Account Feature (Bonus)
 ### Creating Artists 
 
