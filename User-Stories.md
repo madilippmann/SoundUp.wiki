@@ -102,4 +102,6 @@ _**As a logged in user, I want to be able to search artists by name and genre.**
     * I will be shown a list of results that match or are related to my query.
     * I can click on one of the listed results and be redirected to that artist's page.
 
+## Artist Pages (Bonus)
+__**As a logged out user I want to be able to signup for an artist account or login to my artist account**__
 
