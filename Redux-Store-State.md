@@ -31,7 +31,7 @@ const state = {
         ]
         
     },
-    artists: {
+artists: {
         1: {
             id: 1,
             name: "<name>",
