@@ -1,8 +1,5 @@
-### `/signup`
-_Sign Up Page_
-
-### `/login`
-_Log In Page_
+### `/auth`
+_Splash page with signup and login modals_
 
 ### `/`
 _Discover artists by category_
