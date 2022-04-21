@@ -12,7 +12,6 @@ _Logged in users can logout_
 _Users can create, view, edit, and delete musician bookings_
 
 * `GET /api/bookings`
-* `GET /api/bookings/:bookingId`
 * `POST /api/bookings`
 * `PUT /api/bookings/:bookingId`
 * `DELETE /api/bookings/:bookingId`
@@ -20,17 +19,17 @@ _Users can create, view, edit, and delete musician bookings_
 ## Reviews
 _Users can create, view, edit, and delete artist reviews_
 
-* `GET /api/reviews/:reviewId/comments`
-* `POST /api/reviews/:postId/comments`
-* `PUT /api/reviews/:postId/comments/:commentId`
-* `DELETE /api/reviews/:postId/comments/:commentId`
+* `GET /api/artists/:artistId/reviews/`
+* `POST /api/artists/:artistId/reviews/:reviewId/`
+* `PUT /api/reviews/:reviewId/`
+* `DELETE /api/reviews/:reviewId/`
 
 ## Artists
 _Users can view artists or sign up as an artist to create and edit artist profile_
 * `GET /api/artists`
 * `GET /api/artists/:artistId`
-* `POST /api/artists`
-* `PUT /api/artists/:artistId`
+* `POST /api/artists` (Bonus Feature)
+* `PUT /api/artists/:artistId` (Bonus Feature)
 
 ## Search (bonus)
 _Users can search artists by name_
