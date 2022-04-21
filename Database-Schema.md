@@ -1,3 +1,1 @@
-** is_artist should be artist_id
-![Screen Shot 2022-04-12 at 9 55 08 AM](https://user-images.githubusercontent.com/66145354/163015115-fb4410cd-f74b-4918-8b36-181c5ae17e2b.png)
-
+![soundup_db](https://user-images.githubusercontent.com/66145354/164543952-03f7d030-8435-4e0f-a7ea-bb1985761002.png)
