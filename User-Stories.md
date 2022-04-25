@@ -23,9 +23,9 @@ _**As a registered and unauthorized user, I want to be able to log into my accou
 
 ### Demo User / Public
 
-_**As a logged out user, I would like an easy-to-find demo user button on splash page header that allows me to visit the use of the site's features as a guest.**_
+_**As a logged out user, I would like a demo user button that allows me to visit the use of the site's features as a guest.**_
 
-* When I'm on the splash page:
+* When I'm on the splash page's signup and login modals:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
 
 ### Log Out
@@ -56,7 +56,7 @@ _**As a logged in user, I want to be able to view all my upcoming and previous b
 _**As a logged in user, I want to be able to change existing bookings**_
 
 * When I'm on the /dashboard page and open an individual booking's modal:
-    * I can select an edit button that will render a prefilled form for me to edit and resubmit my booking details.
+    * I can edit button the prefilled form on the booking modal and submit the form to update my booking details.
 
 ### Deleting Bookings:
 
@@ -71,7 +71,7 @@ _**As a logged in user, I want to be able to cancel bookings.**_
 _**As a logged in user, I want to be able to review artists.**_
 
 * When I'm on the artist/:artistId page:
-    * I add a written review and rating for the artist.
+    * I can add a written review and rating for the artist.
 
 ### Viewing Reviews
 
