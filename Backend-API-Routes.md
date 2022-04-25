@@ -25,8 +25,7 @@ _Users can create, view, edit, and delete artist reviews_
 * `DELETE /api/reviews/:reviewId/`
 
 ## Artists
-_Users can view artists_
-_Bonus: Users can sign up as an artist to create and edit artist profile_
+_Users can view artists. Bonus: Users can sign up as an artist to create and edit artist profile_
 * `GET /api/artists`
 * `GET /api/artists/:artistId`
 * `POST /api/artists` (Bonus Feature)
