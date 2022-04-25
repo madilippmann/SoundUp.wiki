@@ -6,8 +6,9 @@ SoundOut is a clone of OpenTable.
 * Users can delete existing artist bookings
 
 ## 2. Reviews
-* Users can comment on posts
-* Users can update comments on posts
+* Users can leave a review on an artist's profile on posts
+* Users can update reviews they're written
+* Users can view all reviews of an artist on that artist's profile page
 * Users can delete comments
 
 ## 3. Search (Bonus)
