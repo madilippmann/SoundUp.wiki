@@ -10,7 +10,7 @@ _Any artist's profile page_
 ### `/dashboard`
 _Page for managing bookings and favorites_
 
-### `/messages` (Bonus)
+### `/messages` (In Progress)
 _Page for direct messages_
 
 
