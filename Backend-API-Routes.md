@@ -39,7 +39,7 @@ _Users can search artists by name_
 _Users can save and un-save their favorite artists_
 * `POST /api/favorites` 
 
-## Direct Messages between Users and Artists (bonus)
+## Direct Messages between Users and Artists (In Progress)
 _Users can send messages to other users or groups of users_
 
 ### Threads (In Progress)
