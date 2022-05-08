@@ -31,23 +31,23 @@ _Users can view artists. Bonus: Users can sign up as an artist to create and edi
 * `POST /api/artists` (Bonus Feature)
 * `PUT /api/artists/:artistId` (Bonus Feature)
 
-## Search (bonus)
+## Search (In Progress)
 _Users can search artists by name_
 * `GET /api/search/:searchQuery`
 
-## Favorites (bonus)
+## Favorites (In Progress)
 _Users can save and un-save their favorite artists_
 * `POST /api/favorites` 
 
 ## Direct Messages between Users and Artists (bonus)
 _Users can send messages to other users or groups of users_
 
-### Threads (bonus)
+### Threads (In Progress)
 * `GET /api/threads`
 * `GET /api/threads/:threadId`
 * `POST /api/threads` 
 
-### Messages (bonus)
+### Messages (In Progress)
 * `GET /api/threads/:threadId/messages`
 * `POST /api/threads/:threadId/messages`
 
