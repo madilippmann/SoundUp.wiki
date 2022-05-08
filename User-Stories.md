@@ -98,7 +98,7 @@ _**As a logged in user, I want to be able to delete a review.**_
 * When I'm on the /artist/:artistId page:
        * I can select a delete button that will delete my review and remove it from the comment section of that artist's page.
 
-# Search Feature (Bonus)
+# Search Feature (In Progress)
 
 _**As a logged in user, I want to be able to search artists by name and genre.**_
 
@@ -107,7 +107,7 @@ _**As a logged in user, I want to be able to search artists by name and genre.**
     * I can click on one of the listed results and be redirected to that artist's page.
 
 
-# Favorites Feature (Bonus)
+# Favorites Feature (In Progress)
 
 ### Creating / Deleting Favorites
 _**As a logged in user, I want to be favorite or un-favorite favorite any artist.**_
@@ -123,7 +123,7 @@ _**As a logged in user, I want to be view my favorite artists.**_
     * I can selected a tab that will display preview cards for all my favorited artists.
     * Upon selecting one of those artist preview cards, I will be redirected that that artist's page.
 
-# Artist Account Feature (Bonus)
+# Artist Account Feature (In Progress)
 ### Creating Artists 
 
 _**As a logged out user I want to be able to signup for a regular account with added artist permissions.**_
@@ -154,7 +154,7 @@ _**As a logged in user with an artist account, I want to be able to up my artist
     * Upon submitting that form with my adjusted information, my artist profile page will be updated.
 
 
-# Direct Messaging (Bonus)
+# Direct Messaging (In Progress)
 
 ### Creating Message Threads
 * When I'm on the /messages page:
